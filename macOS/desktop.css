@@ -1,0 +1,45 @@
+body {grid-template-columns:minmax(0,1fr); --muted:#99a5ba; --dim:#728096}
+main,footer,.ftop,.acct {min-width:0}
+header {overflow:visible;position:relative;z-index:20}
+header .follow,header .gh,.maker {display:none!important}
+.ind-menu {right:0;left:auto;max-height:calc(100vh - 70px);overflow:auto}
+.brand i {background:linear-gradient(140deg,#97e7ff,#38c8fa 60%,#1683f6)}
+.bs button.sell.on,.submit.sell {color:#201107}
+.credit {pointer-events:none}
+.acct {overflow-x:auto;align-items:center;scrollbar-width:thin}
+@media (max-width:1450px) {
+  .credit {display:none}
+  .acct {gap:12px;font-size:11px}
+  .ftop .tabs button {padding:9px}
+}
+@media (max-width:1320px) {
+  header .eq {display:none}
+  .ftop {flex-direction:column;align-items:stretch}
+  .acct {padding:6px 12px 8px;margin:0;justify-content:space-between}
+  .ftop .tabs button {flex:1}
+}
+@media (max-width:1170px) {
+  #hdrBid,#hdrAsk {display:none}
+  .tfs button,.hbtn {padding:4px 6px}
+  header {gap:5px}
+  .acct {gap:8px}
+}
+@media (max-width:985px) {
+  .brand {font-size:0;gap:0;margin:0}
+  .tfs button,.hbtn {padding:4px}
+  .acct {font-size:10px}
+}
+@media (max-height:815px) and (min-width:901px){
+  body {grid-template-rows:42px minmax(0,1fr) clamp(130px,21vh,180px)}
+  .ticket {gap:8px;padding:8px 12px}
+}
+@media (max-height:710px) {
+ .ticket {gap:6px;padding:7px 10px}
+ .ticket .head {display:none}
+ .ticket .bs button {padding:5px 8px}
+ .ticket .bs small {display:inline;margin-right:8px}
+ .ticket .lbl {margin-bottom:3px}
+ .summary {padding:6px 9px;gap:2px}
+ .submit {padding:8px}
+ .field button {height:28px}
+}
